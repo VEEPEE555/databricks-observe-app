@@ -24,7 +24,7 @@ class Settings:
 
         # Optional settings with defaults
         self.DATABRICKS_ACCOUNT_ID = os.getenv("DATABRICKS_ACCOUNT_ID")
-        self.APP_TITLE = os.getenv("APP_TITLE", "Databricks Observability Dashboard")
+        self.APP_TITLE = os.getenv("APP_TITLE", "Databricks Observability")
         self.DEFAULT_TIME_RANGE_DAYS = int(os.getenv("DEFAULT_TIME_RANGE_DAYS", "30"))
         self.CACHE_TTL_SECONDS = int(os.getenv("CACHE_TTL_SECONDS", "300"))
 
